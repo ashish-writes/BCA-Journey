@@ -1,7 +1,8 @@
 Unit 1 – Course Content
 ------------------------
- 1. Digital Principles
-  -------------------
+
+1. Digital Principles
+    -----------------
   
    1. Definition of Digital Signals
    2. Digital Logic
@@ -32,6 +33,8 @@ Unit 1 – Course Content
    9. Hexadecimal Arithmetic
     
 5. Binary Codes
+   ------------
+   
    1. Decimal Codes
    2. Error Detecting and Correcting Codes
    3. ASCII
