@@ -24,3 +24,6 @@ This folder contains my notes, programs, assignments, and projects from Semester
 - Upload notes 
 - Practice coding daily
 - Complete assignments on time
+
+
+Maintained by - Ashish sabar
