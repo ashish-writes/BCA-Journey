@@ -23,7 +23,7 @@ Unit 2 – Course Content
 
   1. 4-Bit Register with Parallel Load
   2. Shift Registers
-  3. Bidirectional Shift Register with Parallel Load
+  3. Bidirectional Shift Register with Parallel       Load
 
 4. Binary Counters
 
