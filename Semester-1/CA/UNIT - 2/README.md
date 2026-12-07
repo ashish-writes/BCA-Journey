@@ -21,24 +21,24 @@ Unit 2 – Course Content
 
 3. Registers
 
-  1. 4-Bit Register with Parallel Load
-  2. Shift Registers
-  3. Bidirectional Shift Register with Parallel       Load
+   1. 4-Bit Register with Parallel Load
+   2. Shift Registers
+   3. Bidirectional Shift Register with Parallel       Load
 
 4. Binary Counters
 
-  1. 4-Bit Synchronous Binary Counter
-  2. 4-Bit Asynchronous Binary Counter
+   1. 4-Bit Synchronous Binary Counter
+   2. 4-Bit Asynchronous Binary Counter
 
   ---
 
 Learning Goals
 
-- Understand the fundamentals of combinational circuits.
-- Learn the working of Half Adders and Full Adders.
+- Understand the fundamentals of combinational     circuits.
+- Learn the working of Half Adders and Full        Adders.
 - Understand different types of flip-flops.
 - Learn registers and shift register operations.
-- Understand synchronous and asynchronous binary counters.
+- Understand synchronous and asynchronous binary   counters.
 
 ---
 
