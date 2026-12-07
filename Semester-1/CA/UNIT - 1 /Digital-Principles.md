@@ -16,6 +16,7 @@ Notes will be added here.
 4. Von Neumann Architecture
 
 Notes will be added here.
+
 ---
 
 Maintained by: Ashish Sabar
