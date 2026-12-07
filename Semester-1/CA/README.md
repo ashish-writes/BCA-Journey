@@ -14,3 +14,6 @@ Units
 - "Unit 4" (Unit-4/Notes.md)
 
 Goal: Learn Computer Architecture from basic concepts to advanced topics and maintain organized notes throughout my BCA journey.
+
+__________________________________________________________________________________________________________________________
+Maintained by - Ashish sabar
