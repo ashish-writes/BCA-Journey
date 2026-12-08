@@ -1,9 +1,8 @@
 Digital Principles
 ---
 
-1. Digital Signals
-
-   1. Digital Signals
+1. DIGITAL SIGNALS
+   ---------------
 
 Definition
 
@@ -45,7 +44,8 @@ Digital signals are important in computer systems because they allow information
 
 Lesson Status: Completed
 
-2. Digital Logic
+2. DIGITAL LOGIC
+   -------------
 
 
    2.1 Introduction to Digital Logic
@@ -237,14 +237,14 @@ NAND and NOR gates are called Universal Gates because all basic logic gates can 
    2.6 Conclusion
 
    Logic gates are the basic building blocks of digital electronic circuits. They perform logical operations using          binary values 0 and 1.
- 
-   Lesson Status: Completed
+
 
 3. Digital Computers
+   -----------------
 
    Notes will be added here.
 
-4. Von Neumann Architecture
+5. Von Neumann Architecture
 
    Notes will be added here.
 
